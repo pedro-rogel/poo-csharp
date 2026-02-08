@@ -1,0 +1,14 @@
+C:\Users\Pedro Rogel\repos\poo-exercicies\bin\Debug\net10.0\poo-exercicies.exe
+C:\Users\Pedro Rogel\repos\poo-exercicies\bin\Debug\net10.0\poo-exercicies.deps.json
+C:\Users\Pedro Rogel\repos\poo-exercicies\bin\Debug\net10.0\poo-exercicies.runtimeconfig.json
+C:\Users\Pedro Rogel\repos\poo-exercicies\bin\Debug\net10.0\poo-exercicies.dll
+C:\Users\Pedro Rogel\repos\poo-exercicies\bin\Debug\net10.0\poo-exercicies.pdb
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.AssemblyInfoInputs.cache
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.AssemblyInfo.cs
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.csproj.CoreCompileInputs.cache
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.dll
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\refint\poo-exercicies.dll
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.pdb
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.genruntimeconfig.cache
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\ref\poo-exercicies.dll
