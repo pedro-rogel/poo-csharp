@@ -3,7 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-namespace poo_exercicies
+namespace poo_exercicies.@class.Passagem
 {
     public class Passagem
     {

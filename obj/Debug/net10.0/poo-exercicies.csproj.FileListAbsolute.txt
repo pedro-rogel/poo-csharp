@@ -12,3 +12,4 @@ C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\refint\poo-exercicie
 C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.pdb
 C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.genruntimeconfig.cache
 C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\ref\poo-exercicies.dll
+C:\Users\Pedro Rogel\repos\poo-exercicies\obj\Debug\net10.0\poo-exercicies.sourcelink.json
